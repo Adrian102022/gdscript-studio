@@ -1,0 +1,36 @@
+{
+  "name": "gdscript-studio",
+  "version": "0.2.0",
+  "private": true,
+  "description": "A browser-based GDScript practice playground built with React, Vite, Monaco and Express.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite --configLoader runner",
+    "dev:server": "tsx watch server/index.ts",
+    "build": "npm run typecheck && vite build --configLoader runner",
+    "preview": "vite preview --configLoader runner",
+    "start": "tsx server/index.ts",
+    "test": "tsx --test server/*.test.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "4.7.0",
+    "express": "5.2.1",
+    "monaco-editor": "0.56.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "24.10.1",
+    "@types/react": "18.3.24",
+    "@types/react-dom": "18.3.7",
+    "tsx": "4.23.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.6"
+  },
+  "overrides": {
+    "dompurify": "3.4.12"
+  }
+}
